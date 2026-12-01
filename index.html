@@ -1,0 +1,192 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Chintana B. - AI and Machine Learning Engineering Student Portfolio">
+    <title>Chintana B. | AIML Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <header>
+        <nav class="navbar">
+            <a href="#home" class="logo">Chintana<span>.</span></a>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <button id="theme-toggle" class="theme-toggle"
+                    aria-label="Toggle dark mode">🌙</button>
+        </nav>
+    </header>
+
+    <!-- Home Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <p class="hero-subtitle">HELLO, WELCOME TO MY PORTFOLIO</p>
+
+            <h1>Building Ideas with <span>Artificial Intelligence</span></h1>
+
+            <p>
+                Hi, I'm Chintana B., an Artificial Intelligence and
+                Machine Learning engineering student passionate about
+                technology, problem-solving and creating meaningful
+                solutions through code.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#services" class="btn">Explore My Work</a>
+                <a href="#contact" class="btn btn-outline">Contact Me</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about section">
+        <div class="container">
+            <h2>About Me</h2>
+
+            <p class="section-description">
+                I am an AIML engineering student interested in developing
+                intelligent applications and practical technology solutions.
+                I enjoy exploring Artificial Intelligence, Machine Learning,
+                Data Analytics and Web Development while continuously
+                improving my technical and problem-solving skills.
+            </p>
+
+            <h3>Technical Skills</h3>
+
+            <div class="skills">
+                <span>Python</span>
+                <span>Java</span>
+                <span>Machine Learning</span>
+                <span>Artificial Intelligence</span>
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JavaScript</span>
+                <span>SQL</span>
+                <span>Power BI</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services / Projects Section -->
+    <section id="services" class="services section">
+        <div class="container">
+            <h2>My Interests & Projects</h2>
+
+            <p class="section-description">
+                Areas I enjoy exploring and projects where I apply my
+                technical knowledge to solve real-world problems.
+            </p>
+
+            <div class="services-grid">
+
+                <div class="service-card">
+                    <h3>AI & Machine Learning</h3>
+                    <p>
+                        Exploring intelligent systems, predictive models
+                        and machine learning applications.
+                    </p>
+                </div>
+
+                <div class="service-card">
+                    <h3>Web Development</h3>
+                    <p>
+                        Building responsive and user-friendly web
+                        applications using modern web technologies.
+                    </p>
+                </div>
+
+                <div class="service-card">
+                    <h3>Data Analytics</h3>
+                    <p>
+                        Transforming data into meaningful insights
+                        through analysis and visualization.
+                    </p>
+                </div>
+
+                <div class="service-card">
+                    <h3>SignSync AI</h3>
+                    <p>
+                        An AI-powered sign language learning and
+                        assessment platform featuring live sign
+                        recognition and progress tracking.
+                    </p>
+                </div>
+
+                <div class="service-card">
+                    <h3>Plant Disease Prediction</h3>
+                    <p>
+                        A machine learning-based system that identifies
+                        plant diseases and provides chatbot assistance.
+                    </p>
+                </div>
+
+                <div class="service-card">
+                    <h3>RoadRescue Vision</h3>
+                    <p>
+                        A deep learning project focused on detecting
+                        road damage and assessing its severity
+                        using road images.
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact section">
+        <div class="container">
+            <h2>Let's Connect</h2>
+
+            <p class="section-description">
+                I'm always interested in connecting with people,
+                exploring opportunities and learning about new
+                technologies. Feel free to reach out!
+            </p>
+
+            <div class="contact-links">
+                <a href="mailto:chintanab831@gmail.com">Email Me</a>
+
+                <a href="https://github.com/Chintana-Projects"
+                   target="_blank" rel="noopener noreferrer">GitHub</a>
+
+                <a href="https://www.linkedin.com/in/chintanab"
+                   target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Chintana B. All Rights Reserved.</p>
+        <p>Designed and developed with passion.</p>
+    </footer>
+
+    <!-- Dark Mode Script -->
+    <script>
+        const themeToggle = document.getElementById("theme-toggle");
+
+        themeToggle.addEventListener("click", function () {
+            document.body.classList.toggle("dark-mode");
+
+            if (document.body.classList.contains("dark-mode")) {
+                themeToggle.textContent = "☀️";
+            } else {
+                themeToggle.textContent = "🌙";
+            }
+        });
+    </script>
+
+</body>
+</html>
