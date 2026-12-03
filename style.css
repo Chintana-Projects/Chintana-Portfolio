@@ -696,3 +696,17 @@ body.light-theme .logo {
 body.light-theme .logo span {
     color: #ff6b00;
 }
+.hero-name {
+    color: #ff6b00;
+    font-weight: 800;
+    letter-spacing: -0.5px;
+    transition: 0.3s ease;
+}
+
+.hero-name:hover {
+    text-shadow: 0 0 18px rgba(255, 107, 0, 0.35);
+}
+
+body.light-theme .hero-name {
+    color: #e85d00;
+}
