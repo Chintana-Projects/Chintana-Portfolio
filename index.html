@@ -4,189 +4,280 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Chintana B. - AI and Machine Learning Engineering Student Portfolio">
-    <title>Chintana B. | AIML Portfolio</title>
+    <meta name="description" content="Chintana B. | AI & Machine Learning Developer Portfolio">
+    <title>Chintana B. | Portfolio</title>
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-    <!-- Navigation Bar -->
-    <header>
-        <nav class="navbar">
-            <a href="#home" class="logo">Chintana<span>.</span></a>
+<header>
+    <nav class="navbar">
+        <a href="#home" class="logo">CB<span>.</span></a>
 
-            <ul class="nav-links">
-                <li><a href="#home">Home</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="#services">Services</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
+        <ul class="nav-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
 
-            <button id="theme-toggle" class="theme-toggle"
-                    aria-label="Toggle dark mode">🌙</button>
-        </nav>
-    </header>
+        <div class="nav-actions">
+            <button id="theme-toggle" aria-label="Switch color theme" title="Toggle theme">
+                ☀
+            </button>
+            <a href="#contact" class="nav-cta">Let's Talk ↗</a>
+        </div>
+    </nav>
+</header>
 
-    <!-- Home Section -->
+<main>
+
+    <!-- HOME -->
     <section id="home" class="hero">
         <div class="hero-content">
-            <p class="hero-subtitle">HELLO, WELCOME TO MY PORTFOLIO</p>
 
-            <h1>Building Ideas with <span>Artificial Intelligence</span></h1>
+            <p class="eyebrow">
+                <span class="dot"></span> AIML ENGINEERING STUDENT
+            </p>
+
+            <h1>
+                Turning ideas<br>
+                into <span class="orange">intelligence.</span>
+            </h1>
+
+            <p class="hero-description">
+                I'm Chintana — an AI & ML engineering student who loves
+                building useful things, solving problems and experimenting
+                with technology.
+            </p>
+
+            <div class="hero-actions">
+                <a href="#projects" class="primary-btn">Explore my work ↗</a>
+                <a href="mailto:chintanab831@gmail.com" class="secondary-btn">
+                    Get in touch
+                </a>
+            </div>
+
+            <div class="hero-bottom">
+                <span>PYTHON</span>
+                <span>·</span>
+                <span>MACHINE LEARNING</span>
+                <span>·</span>
+                <span>WEB DEVELOPMENT</span>
+            </div>
+
+        </div>
+
+        <div class="hero-decoration">
+            <div class="orange-circle"></div>
+            <div class="circle-outline"></div>
+            <span class="decoration-text">THINK.<br>BUILD.<br>REPEAT.</span>
+            <span class="decoration-number">01</span>
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section">
+
+        <div class="section-heading">
+            <span class="section-number">01 / ABOUT</span>
+            <h2>A little bit<br>about <span class="orange">me.</span></h2>
+        </div>
+
+        <div class="about-content">
+            <p>
+                I'm an Artificial Intelligence and Machine Learning
+                engineering student passionate about transforming ideas
+                into practical technology solutions.
+            </p>
 
             <p>
-                Hi, I'm Chintana B., an Artificial Intelligence and
-                Machine Learning engineering student passionate about
-                technology, problem-solving and creating meaningful
-                solutions through code.
+                From machine learning models to interactive applications,
+                I enjoy exploring new technologies, learning through
+                experimentation and creating things that make a difference.
             </p>
 
-            <div class="hero-buttons">
-                <a href="#services" class="btn">Explore My Work</a>
-                <a href="#contact" class="btn btn-outline">Contact Me</a>
+            <div class="about-highlight">
+                <span class="highlight-symbol">✳</span>
+                <span>Curious by nature. Builder by choice.</span>
             </div>
+        </div>
+
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section projects-section">
+
+        <div class="section-heading">
+            <span class="section-number">02 / SELECTED WORK</span>
+            <h2>Things I've<br><span class="orange">built.</span></h2>
+        </div>
+
+        <div class="project-grid">
+
+            <article class="project-card featured">
+                <span class="project-tag">01 — AI / ML</span>
+                <div class="project-symbol">✳</div>
+                <h3>SignSync AI</h3>
+                <p>
+                    An AI-powered sign language learning and assessment
+                    platform with live recognition, lessons and progress tracking.
+                </p>
+                <span class="project-footer">
+                    ACCESSIBILITY · COMPUTER VISION
+                </span>
+            </article>
+
+            <article class="project-card">
+                <span class="project-tag">02 — MACHINE LEARNING</span>
+                <div class="project-symbol">⌁</div>
+                <h3>Plant Disease Prediction</h3>
+                <p>
+                    Machine learning-based plant disease identification
+                    with an integrated chatbot assistant.
+                </p>
+                <span class="project-footer">SVM · PYTHON</span>
+            </article>
+
+            <article class="project-card">
+                <span class="project-tag">03 — DEEP LEARNING</span>
+                <div class="project-symbol">⌖</div>
+                <h3>RoadRescue Vision</h3>
+                <p>
+                    Detecting road damage and estimating severity
+                    from images to support road inspection.
+                </p>
+                <span class="project-footer">YOLO · COMPUTER VISION</span>
+            </article>
+
+            <article class="project-card">
+                <span class="project-tag">04 — DATA ANALYTICS</span>
+                <div class="project-symbol">▥</div>
+                <h3>Student Analytics</h3>
+                <p>
+                    An interactive Power BI dashboard exploring
+                    academic performance and meaningful data insights.
+                </p>
+                <span class="project-footer">POWER BI · VISUALIZATION</span>
+            </article>
+
+            <article class="project-card">
+                <span class="project-tag">05 — PYTHON</span>
+                <div class="project-symbol">⌗</div>
+                <h3>QR Code Generator</h3>
+                <p>
+                    A customizable QR generator for websites,
+                    email addresses and phone numbers.
+                </p>
+                <span class="project-footer">PYTHON · QR</span>
+            </article>
+
+            <article class="project-card">
+                <span class="project-tag">06 — DATABASE</span>
+                <div class="project-symbol">▤</div>
+                <h3>Hotel Management</h3>
+                <p>
+                    A hotel management application built using
+                    Python and MySQL for managing operational data.
+                </p>
+                <span class="project-footer">PYTHON · MYSQL</span>
+            </article>
+
         </div>
     </section>
 
-    <!-- About Section -->
-    <section id="about" class="about section">
-        <div class="container">
-            <h2>About Me</h2>
+    <!-- SKILLS -->
+    <section id="skills" class="section skills-section">
 
-            <p class="section-description">
-                I am an AIML engineering student interested in developing
-                intelligent applications and practical technology solutions.
-                I enjoy exploring Artificial Intelligence, Machine Learning,
-                Data Analytics and Web Development while continuously
-                improving my technical and problem-solving skills.
-            </p>
-
-            <h3>Technical Skills</h3>
-
-            <div class="skills">
-                <span>Python</span>
-                <span>Java</span>
-                <span>Machine Learning</span>
-                <span>Artificial Intelligence</span>
-                <span>HTML</span>
-                <span>CSS</span>
-                <span>JavaScript</span>
-                <span>SQL</span>
-                <span>Power BI</span>
-            </div>
+        <div class="section-heading">
+            <span class="section-number">03 / TOOLKIT</span>
+            <h2>My current<br><span class="orange">stack.</span></h2>
         </div>
+
+        <div class="skills-list">
+            <span>Python</span>
+            <span>Java</span>
+            <span>Machine Learning</span>
+            <span>Artificial Intelligence</span>
+            <span>HTML & CSS</span>
+            <span>JavaScript</span>
+            <span>SQL</span>
+            <span>Power BI</span>
+        </div>
+
     </section>
 
-    <!-- Services / Projects Section -->
-    <section id="services" class="services section">
-        <div class="container">
-            <h2>My Interests & Projects</h2>
+    <!-- CONTACT -->
+    <section id="contact" class="contact-section">
 
-            <p class="section-description">
-                Areas I enjoy exploring and projects where I apply my
-                technical knowledge to solve real-world problems.
-            </p>
+        <span class="section-number">04 / CONTACT</span>
 
-            <div class="services-grid">
+        <h2>Have an idea?<br>Let's <span class="orange">build it.</span></h2>
 
-                <div class="service-card">
-                    <h3>AI & Machine Learning</h3>
-                    <p>
-                        Exploring intelligent systems, predictive models
-                        and machine learning applications.
-                    </p>
-                </div>
+        <p>
+            Open to collaborations, opportunities and interesting conversations.
+        </p>
 
-                <div class="service-card">
-                    <h3>Web Development</h3>
-                    <p>
-                        Building responsive and user-friendly web
-                        applications using modern web technologies.
-                    </p>
-                </div>
+        <a href="mailto:chintanab831@gmail.com" class="primary-btn">
+            Say Hello ↗
+        </a>
 
-                <div class="service-card">
-                    <h3>Data Analytics</h3>
-                    <p>
-                        Transforming data into meaningful insights
-                        through analysis and visualization.
-                    </p>
-                </div>
+        <div class="social-links">
+            <a href="https://github.com/Chintana-Projects"
+               target="_blank" rel="noopener noreferrer">GitHub ↗</a>
 
-                <div class="service-card">
-                    <h3>SignSync AI</h3>
-                    <p>
-                        An AI-powered sign language learning and
-                        assessment platform featuring live sign
-                        recognition and progress tracking.
-                    </p>
-                </div>
+            <a href="https://www.linkedin.com/in/chintanab"
+               target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
 
-                <div class="service-card">
-                    <h3>Plant Disease Prediction</h3>
-                    <p>
-                        A machine learning-based system that identifies
-                        plant diseases and provides chatbot assistance.
-                    </p>
-                </div>
-
-                <div class="service-card">
-                    <h3>RoadRescue Vision</h3>
-                    <p>
-                        A deep learning project focused on detecting
-                        road damage and assessing its severity
-                        using road images.
-                    </p>
-                </div>
-
-            </div>
+            <a href="mailto:chintanab831@gmail.com">Email ↗</a>
         </div>
+
     </section>
 
-    <!-- Contact Section -->
-    <section id="contact" class="contact section">
-        <div class="container">
-            <h2>Let's Connect</h2>
+</main>
 
-            <p class="section-description">
-                I'm always interested in connecting with people,
-                exploring opportunities and learning about new
-                technologies. Feel free to reach out!
-            </p>
+<footer>
+    <span>CHINTANA B. © 2026</span>
+    <span>DESIGNED WITH INTENTION.</span>
+</footer>
 
-            <div class="contact-links">
-                <a href="mailto:chintanab831@gmail.com">Email Me</a>
+<!-- THEME TOGGLE SCRIPT -->
+<script>
+    const toggle = document.getElementById("theme-toggle");
+    const body = document.body;
 
-                <a href="https://github.com/Chintana-Projects"
-                   target="_blank" rel="noopener noreferrer">GitHub</a>
+    function updateToggle() {
+        const isLight = body.classList.contains("light-theme");
+        toggle.textContent = isLight ? "☾" : "☀";
+        toggle.setAttribute(
+            "aria-label",
+            isLight ? "Switch to dark mode" : "Switch to light mode"
+        );
+    }
 
-                <a href="https://www.linkedin.com/in/chintanab"
-                   target="_blank" rel="noopener noreferrer">LinkedIn</a>
-            </div>
-        </div>
-    </section>
+    // Load saved preference
+    const savedTheme = localStorage.getItem("portfolio-theme");
 
-    <!-- Footer -->
-    <footer>
-        <p>© 2026 Chintana B. All Rights Reserved.</p>
-        <p>Designed and developed with passion.</p>
-    </footer>
+    if (savedTheme === "light") {
+        body.classList.add("light-theme");
+    }
 
-    <!-- Dark Mode Script -->
-    <script>
-        const themeToggle = document.getElementById("theme-toggle");
+    updateToggle();
 
-        themeToggle.addEventListener("click", function () {
-            document.body.classList.toggle("dark-mode");
+    toggle.addEventListener("click", function () {
+        body.classList.toggle("light-theme");
 
-            if (document.body.classList.contains("dark-mode")) {
-                themeToggle.textContent = "☀️";
-            } else {
-                themeToggle.textContent = "🌙";
-            }
-        });
-    </script>
+        const isLight = body.classList.contains("light-theme");
+
+        localStorage.setItem(
+            "portfolio-theme",
+            isLight ? "light" : "dark"
+        );
+
+        updateToggle();
+    });
+</script>
 
 </body>
 </html>
